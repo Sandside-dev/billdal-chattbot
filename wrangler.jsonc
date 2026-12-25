@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // Namnet blir en del av adressen: https://chatt.<ditt-konto>.workers.dev
-  "name": "chatt",
+  // Namnet blir en del av adressen: https://billdal-chattbot-test.<ditt-konto>.workers.dev
+  "name": "billdal-chattbot-test",
   "main": "src/worker.ts",
   "compatibility_date": "2026-11-01",
 

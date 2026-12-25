@@ -34,7 +34,7 @@ npm run prova                    # skapar Billdals chatt och läser in sidorna
 | `npm run fragetest` | Testar chatten med många frågor. Kostar pengar. |
 | `npm test` | Kör testerna, utan nätverk och utan AI |
 | `npm run typecheck` | Kontrollerar TypeScript |
-| `npm run deploy` | Publicerar på ditt eget Cloudflare-konto |
+| `npm run deploy` | Publicerar en egen testversion (`billdal-chattbot-test`) på ditt Cloudflare-konto. Den riktiga chatten ändras inte. |
 
 ## Var saker finns
 
